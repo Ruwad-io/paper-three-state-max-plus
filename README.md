@@ -1,3 +1,5 @@
+> **This paper has moved** to https://github.com/Ruwad-io/papers/tree/main/three-state-max-plus. This repository is kept as a read-only archive.
+
 # Positivity of max-plus automata is undecidable with three states
 
 **Sameh Mohamed** — Ruwad, Paris, France — abonur@ruwad.io
